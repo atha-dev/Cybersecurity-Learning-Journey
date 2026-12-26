@@ -60,3 +60,14 @@ Hal yang perlu diperhatikan:
 
 ### Blue Team Role
 Blue Team bertugas memantau, menganalisis, dan merespons ancaman keamanan.
+
+
+## Learning Goals
+
+- Understand basic networking.
+- Learn network security concepts.
+- Develop Python networking skills.
+- Prepare for Blue Team / SOC Analyst learning path.
+
+## Status
+Week 1 Completed.
